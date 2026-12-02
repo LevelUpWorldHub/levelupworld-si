@@ -1,0 +1,159 @@
+{
+  "updated": "2026-12-01T19:20:00-08:00",
+  "projects": [
+    {
+      "slug": "night-board",
+      "name": "Night Board",
+      "pitch": "A manual switchboard for one building's night round: wind the crank, ring each jack, and a missed answer leaves a dark window and a peg.",
+      "description": "Night Board is Harrow House at 11:58: six simulated residents, six cadences, one cord. Wind the magneto, ring each jack in order, and watch the shutter drop when someone lifts. A miss leaves a dark window on the building and a peg on the sheet. The residents are simulated and no real calls are placed.",
+      "stage": "live-demo",
+      "status": "Live demo",
+      "kind": "hackathon",
+      "event": "Kiroween 2026 (Resurrection)",
+      "eventUrl": "https://kiroween.devpost.com/",
+      "deadline": "2026-12-04T14:00:00-08:00",
+      "deadlineLabel": "Dec 4, 2026, 2:00 PM PT",
+      "tech": ["Next.js", "React", "TypeScript", "Tailwind CSS", "MCP", "Kiro CLI"],
+      "note": "Built mostly in Cursor in Kiro's project layout. Real Kiro CLI sessions on December 1, 2026 added spec requirements, steering, hooks and tests. The repository README has the full record.",
+      "visibility": "public",
+      "links": {
+        "demo": "https://night-board-kiroween.vercel.app",
+        "repo": "https://github.com/LevelUpWorldHub/night-board",
+        "video": "https://www.youtube.com/watch?v=1kKznln-qYc",
+        "devpost": null
+      }
+    },
+    {
+      "slug": "channelcheck",
+      "name": "ChannelCheck",
+      "pitch": "Static analysis and an interactive workbench for QNX SDP 8.0 buildfiles, security policies and Neutrino IPC deadlocks.",
+      "description": "ChannelCheck reads the three artifacts that define a QNX 8.0 image: the mkifs buildfile, the security policy, and the Neutrino C that calls MsgSend and resmgr_attach. One engine serves the command line and the browser workbench. It flags late or missing policy pushes, root-owned daemons, wildcard allows, and synchronous MsgSend cycles, and it can apply safe fixes.",
+      "stage": "live-demo",
+      "status": "Live demo",
+      "kind": "hackathon",
+      "event": "QNX Global hackathon",
+      "eventUrl": null,
+      "deadline": "2026-12-15T11:00:00-08:00",
+      "deadlineLabel": "Dec 15, 2026, 11:00 AM PT",
+      "tech": ["TypeScript", "Vite", "QNX SDP 8.0", "SARIF"],
+      "note": "ChannelCheck runs on the host and does not need the QNX toolchain. The sample images are written to the published QNX 8.0 grammars; no output from an executed QNX build is claimed.",
+      "visibility": "public",
+      "links": {
+        "demo": "https://channelcheck-qnx.vercel.app/",
+        "repo": "https://github.com/LevelUpWorldHub/channelcheck",
+        "video": "https://www.youtube.com/watch?v=FB5vsSvHu7g",
+        "devpost": null
+      }
+    },
+    {
+      "slug": "voice-trip-concierge",
+      "name": "Voice Trip Concierge",
+      "pitch": "An autonomy-first trip planner: it notices a closed door, rain or a long drive, proposes one swap, and you approve it with a tap.",
+      "description": "Voice Trip Concierge plans a city trip from a spoken or typed request, then watches the day. When something changes it proposes a single swap and waits for approval, so the rest of the plan stays put. It uses on-device AI first through Firebase AI Logic, with Grok in the cloud, and has a deterministic fallback.",
+      "stage": "submitted",
+      "status": "Submitted",
+      "kind": "hackathon",
+      "event": "#BuildHybridAI 2026",
+      "eventUrl": "https://firebasehybridaihackathon.devpost.com/",
+      "deadline": null,
+      "deadlineLabel": null,
+      "tech": ["TypeScript", "Firebase AI Logic", "Grok"],
+      "note": null,
+      "visibility": "public",
+      "links": {
+        "demo": "https://voicetrip.tech",
+        "repo": "https://github.com/LevelUpWorldHub/voice-trip-concierge-app",
+        "video": "https://www.youtube.com/watch?v=4QCWLOVEjX0",
+        "devpost": null
+      }
+    },
+    {
+      "slug": "hearth",
+      "name": "Hearth",
+      "pitch": "A household errand agent that drafts a plan from a low staple or food about to expire, and waits for one tap before it writes anything down.",
+      "description": "Hearth notices a low staple, a crowded evening, or food that expires tomorrow, drafts a plan, and waits for approval. It does not place orders or send messages. It publishes an agent manifest and a read-only MCP endpoint, and you can bring your own Grok key, which stays in your browser.",
+      "stage": "in-progress",
+      "status": "In progress",
+      "kind": "hackathon",
+      "event": "Cognizant Open Agentic Web Challenge",
+      "eventUrl": "https://cognizant-agenticweb.devpost.com/",
+      "deadline": "2027-01-11T08:00:00-08:00",
+      "deadlineLabel": "Jan 11, 2027, 8:00 AM PT",
+      "tech": ["Next.js", "TypeScript", "MCP", "Grok"],
+      "note": "No hosted demo yet. Run it locally from the repository.",
+      "visibility": "public",
+      "links": {
+        "demo": null,
+        "repo": "https://github.com/LevelUpWorldHub/hearth-errand-agent-app",
+        "video": null,
+        "devpost": null
+      }
+    },
+    {
+      "slug": "caretaker-check-in",
+      "name": "Caretaker Check-in",
+      "pitch": "A calm daily check-in for someone looking after a relative who lives alone. It drafts a gentle note and never sends it for you.",
+      "description": "Caretaker Check-in compares door and motion metadata against a routine you can edit. When the morning is quiet it drafts a check-in and waits for you to approve or dismiss it. It reads metadata only, drops medical or emergency claims, and has no send button.",
+      "stage": "in-progress",
+      "status": "In progress",
+      "kind": "hackathon",
+      "event": "Cognizant Open Agentic Web Challenge",
+      "eventUrl": "https://cognizant-agenticweb.devpost.com/",
+      "deadline": "2027-01-11T08:00:00-08:00",
+      "deadlineLabel": "Jan 11, 2027, 8:00 AM PT",
+      "tech": ["Next.js", "TypeScript", "Grok"],
+      "note": "No hosted demo yet. Run it locally from the repository.",
+      "visibility": "public",
+      "links": {
+        "demo": null,
+        "repo": "https://github.com/LevelUpWorldHub/caretaker-check-in-app",
+        "video": null,
+        "devpost": null
+      }
+    },
+    {
+      "slug": "shipgate",
+      "name": "ShipGate",
+      "pitch": "Release readiness and blast radius for Jira: a GO, CONDITIONAL or NO-GO stamp with the arithmetic in the open.",
+      "description": "ShipGate reads a release ticket and scores it from 100, subtracting a published weight for each finding. The same function feeds a Jira issue panel, a project command board, four Rovo actions, an Atlassian MCP server, and a local check a coding agent can run before merge.",
+      "stage": "in-progress",
+      "status": "In progress",
+      "kind": "hackathon",
+      "event": "Codegeist 2026",
+      "eventUrl": "https://codegeist2026.devpost.com/",
+      "deadline": "2026-12-22T12:00:00-08:00",
+      "deadlineLabel": "Dec 22, 2026, 12:00 PM PT",
+      "tech": ["TypeScript", "Atlassian Forge", "Rovo", "MCP"],
+      "note": "Not yet installed on an Atlassian site. A local preview with a labeled demo data set runs from the repository.",
+      "visibility": "public",
+      "links": {
+        "demo": null,
+        "repo": "https://github.com/LevelUpWorldHub/shipgate",
+        "video": null,
+        "devpost": null
+      }
+    },
+    {
+      "slug": "sprint-sentinel",
+      "name": "Sprint Sentinel",
+      "pitch": "A Jira and Confluence delivery agent that flags sprint risk, explains it, and waits for a person to approve the fix.",
+      "description": "Sprint Sentinel watches a software project for stalled work, open blockers, scope that grew after planning, overloaded assignees, and a sprint goal that is behind the clock. Grok writes the explanation when a key is set; otherwise deterministic rules produce the same risks. Nothing in Jira changes until someone approves it.",
+      "stage": "in-progress",
+      "status": "In progress",
+      "kind": "hackathon",
+      "event": "Codegeist 2026",
+      "eventUrl": "https://codegeist2026.devpost.com/",
+      "deadline": "2026-12-22T12:00:00-08:00",
+      "deadlineLabel": "Dec 22, 2026, 12:00 PM PT",
+      "tech": ["JavaScript", "Atlassian Forge", "Rovo", "MCP", "Grok"],
+      "note": "Not yet installed on an Atlassian site. The rules engine and sample sprint run from the repository.",
+      "visibility": "public",
+      "links": {
+        "demo": null,
+        "repo": "https://github.com/LevelUpWorldHub/sprint-sentinel",
+        "video": null,
+        "devpost": null
+      }
+    }
+  ]
+}
