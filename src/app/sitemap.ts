@@ -1,8 +1,9 @@
 import type { MetadataRoute } from "next";
 import { getProjects } from "@/lib/projects";
+import { SITE_ORIGIN } from "@/lib/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const base = "https://levelupworld.si";
+  const base = SITE_ORIGIN;
   return [
     { url: `${base}/` },
     { url: `${base}/projects` },

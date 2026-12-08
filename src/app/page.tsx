@@ -1,6 +1,11 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { getProjects } from "@/lib/projects";
 import { ProjectCard } from "@/components/ProjectCard";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
 
 const FEATURED = ["night-board", "channelcheck", "voice-trip-concierge"];
 
