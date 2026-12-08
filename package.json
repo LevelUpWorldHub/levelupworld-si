@@ -1,8 +1,8 @@
 {
-  "name": "levelupworld-si",
+  "name": "levelupworld",
   "version": "1.0.0",
   "private": true,
-  "description": "Level Up LLC public site and project showcase (levelupworld.si)",
+  "description": "Level Up LLC public site and project showcase (https://levelupworld.io)",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

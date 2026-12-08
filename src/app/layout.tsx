@@ -1,16 +1,17 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { SITE_ORIGIN } from "@/lib/site";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://levelupworld.si"),
+  metadataBase: new URL(SITE_ORIGIN),
   title: { default: "LevelUpWorld | Level Up LLC", template: "%s | LevelUpWorld" },
   description:
     "Level Up LLC builds secure, governed autonomous AI agents. Browse the hackathon projects and tools we are building.",
   openGraph: {
     title: "LevelUpWorld | Level Up LLC",
     description: "Secure, governed autonomous AI agents and the projects we are building.",
-    url: "https://levelupworld.si",
+    url: SITE_ORIGIN,
     siteName: "LevelUpWorld",
     type: "website",
   },

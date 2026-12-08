@@ -1,6 +1,6 @@
-# levelupworld-si
+# levelupworld
 
-Public site and project showcase for Level Up LLC (levelupworld.si). Next.js App Router, static output, no database.
+Public site and project showcase for Level Up LLC (https://levelupworld.io). Next.js App Router, static output, no database.
 
 ## Pages
 
