@@ -4,7 +4,7 @@ import { ProjectsBrowser } from "@/components/ProjectsBrowser";
 
 export const metadata: Metadata = {
   title: "Work",
-  description: "Hackathon projects and tools built by Level Up LLC, with live demos, source and videos.",
+  description: "Hackathon projects and tools built by Level Up World LLC, with live demos, source and videos.",
   alternates: { canonical: "/projects" },
 };
 
