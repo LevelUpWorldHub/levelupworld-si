@@ -1,6 +1,6 @@
 # levelupworld
 
-Public site and project showcase for Level Up LLC (https://levelupworld.io). Next.js App Router, static output, no database.
+Public site and project showcase for Level Up World LLC (https://levelupworld.io). Next.js App Router, static output, no database.
 
 ## Pages
 
@@ -18,7 +18,7 @@ Rules for entries:
 - Every link must already be public and load without a login. Use `null` for a link that does not exist yet. Never guess a URL.
 - Videos go on the @LevelUpWorld-e2p YouTube channel only.
 - Event names are text only. No event logos.
-- Company name is Level Up LLC.
+- Company name is Level Up World LLC.
 
 `npm run check:data` enforces the schema rules and fails on withheld topics.
 

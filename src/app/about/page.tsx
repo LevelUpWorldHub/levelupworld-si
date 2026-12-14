@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "About",
-  description: "About Level Up LLC and LevelUpWorld.",
+  description: "About Level Up World LLC and LevelUpWorld.",
   alternates: { canonical: "/about" },
 };
 
@@ -11,7 +11,7 @@ export default function About() {
     <section aria-labelledby="about">
       <h1 id="about" style={{ fontSize: "2.4rem" }}>About</h1>
       <p className="lead">
-        Level Up LLC, based in Vancouver, Washington, builds secure, human-approved AI agents and
+        Level Up World LLC, based in Vancouver, Washington, builds secure, human-approved AI agents and
         the tools around them.
       </p>
       <p>

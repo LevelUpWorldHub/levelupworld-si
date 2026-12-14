@@ -5,11 +5,11 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_ORIGIN),
-  title: { default: "LevelUpWorld | Level Up LLC", template: "%s | LevelUpWorld" },
+  title: { default: "LevelUpWorld | Level Up World LLC", template: "%s | LevelUpWorld" },
   description:
-    "Level Up LLC builds secure, governed autonomous AI agents. Browse the hackathon projects and tools we are building.",
+    "Level Up World LLC builds secure, governed autonomous AI agents. Browse the hackathon projects and tools we are building.",
   openGraph: {
-    title: "LevelUpWorld | Level Up LLC",
+    title: "LevelUpWorld | Level Up World LLC",
     description: "Secure, governed autonomous AI agents and the projects we are building.",
     url: SITE_ORIGIN,
     siteName: "LevelUpWorld",
@@ -40,7 +40,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <main id="main">{children}</main>
         <footer>
           <p>
-            &copy; 2026 Level Up LLC, Vancouver, WA. All rights reserved.
+            &copy; 2026 Level Up World LLC, Vancouver, WA. All rights reserved.
           </p>
           <p>
             <a href="https://github.com/LevelUpWorldHub" target="_blank" rel="noopener noreferrer">
